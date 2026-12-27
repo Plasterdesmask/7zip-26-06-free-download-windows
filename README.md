@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="7-Zip 26.06 logo" width="96"></p>
 <h1 align="center">7-Zip 26.06</h1>
 <p align="center">Free open-source archiver for Windows that packs files into 7z, ZIP, TAR and XZ with AES-256 encryption</p>
+<p align="center"><b>7-Zip 26.06 26.06 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD-3-Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -107,6 +108,14 @@ The x64 installer (7z2606-x64.exe) covers Intel and AMD machines, and 7z2606-arm
 No for the portable build or for the command line tool. The Explorer context menu is written to the registry, so that part of the installer asks for administrator rights once.
 
 </details>
+
+<details>
+<summary>Where can I download 7-Zip 26.06 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the 7-Zip 26.06 26.06 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: 7zip 2026 free download, 7zip 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
