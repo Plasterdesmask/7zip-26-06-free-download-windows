@@ -1,7 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="7-Zip 26.06 logo" width="96"></p>
 <h1 align="center">7-Zip 26.06</h1>
 <p align="center">Free open-source archiver for Windows that packs files into 7z, ZIP, TAR and XZ with AES-256 encryption</p>
-<p align="center"><b>7-Zip 26.06 26.06 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>7-Zip 26.06 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD-3-Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
