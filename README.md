@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="7-Zip 26.06 logo" width="96"></p>
 <h1 align="center">7-Zip 26.06</h1>
 <p align="center">Free open-source archiver for Windows that packs files into 7z, ZIP, TAR and XZ with AES-256 encryption</p>
-<p align="center"><b>7-Zip 26.06 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>7-Zip 26.06 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD-3-Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-26.06-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -18,33 +20,34 @@ The installer is about 2 MB and gives you two front ends: the 7-Zip File Manager
 
 ## Screenshots
 
-![7-Zip 26.06 File Manager on Windows with the folder tree on the left and the C:\Windows\system32 listing on the right](screenshots/7zip_file_manager.png)
+![7-Zip 26.06 File Manager on Windows with the folder tree on the left and the C:\Windows\system32 listing on the right](screenshots/7zip-2026-2.png)
 
-![7-Zip File Manager drive list showing total size, free space and filesystem type for each volume](screenshots/7zip_drive_list.png)
+![7-Zip File Manager drive list showing total size, free space and filesystem type for each volume](screenshots/7zip-2026-1.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **7z format with LZMA2:** The native 7z container uses LZMA and LZMA2 with optional BCJ and BCJ2 filters for executables, solid archives, multi-volume splitting and high-dictionary modes. It usually beats ZIP on the same files, and the install includes the 7-Zip benchmark so you can measure the difference on your own machine.
-
 - **AES-256 archive encryption:** 7z archives can be encrypted with AES-256 in CBC mode, including file names, and the same format supports header compression and passwords supplied through the command line for scripted archives.
-
 - **Reads the formats Windows does not:** The same window opens RAR, ISO, WIM, UDF, DMG, HFS, CAB, MSI, RPM, DEB, ARJ, LZH, CHM, VHD, XZ, TAR, GZIP, BZIP2 and ZIP. Windows 11's own Explorer still cannot open many of these, which is why the context menu is the usual way people install it.
-
 - **Explorer context menu:** After a normal install, right-clicking any file or folder in Explorer adds the 7-Zip submenu: Extract Here, Extract to a folder with the archive name, Test Archive, Compress to 7z, ZIP or TAR, plus a CRC SHA entry that computes CRC32, SHA-1, SHA-256 and SHA-384 hashes.
-
 - **File Manager window:** 7zFM is a two-pane file manager with a folder tree, a toolbar for Add, Extract, Test, Copy, Move and Delete, and a preview pane. It opens archives as folders, so you can pull a single file out of an ISO or a 20 GB archive without unpacking the rest.
-
 - **Command line 7z.exe:** The console tool covers add, extract, test, update, list and hash operations with switches like -p for passwords, -v for volumes, -mx for compression level and -spf for full paths. 26.01 added the -spo switch that controls how the output directory path is generated during extraction.
-
 - **Self-extracting archives:** The package includes the 7zSD modules for making self-extracting .exe archives that unpack on machines where 7-Zip is not installed.
-
 - **Open source and free of cost:** 7-Zip is LGPL-2.1 with the unRAR restriction on the RAR decoder. There is no paid edition, no account, no advertising and no installer bundle.
 
-## How it works
+## What's new in 26.06
+
+- **7z format with LZMA2**
+- **AES-256 archive encryption**
+- **Reads the formats Windows does not**
+- **Explorer context menu**
+
+## How to install
 
 1. Press the download button on this page and get the installer for your architecture (x64, ARM64 or 32-bit) from the landing page.
 2. Run the setup and confirm the install folder. The Explorer context menu option is enabled by default; deselect it if you only want the standalone tools.
@@ -128,6 +131,13 @@ No warranty. This build is provided on an "as is" basis, without warranty of any
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: 7zip 2026 · 7zip 2026 free download · 7zip 2026 full version · 7zip 2026 offline installer · 7zip 2026 windows 11 · 7zip 2026 windows 10 · 7zip 2026 setup · 7zip 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
