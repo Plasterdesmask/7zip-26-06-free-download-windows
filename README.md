@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_7zip-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 7-Zip 26.06 is the current Windows release of Igor Pavlov's archiver, published on 6 November 2026. The 26.xx line has been a steady run of fixes: 26.05 improved unpacking of Z archives and Mach-O files, 26.03 improved Joliet ISO images and compound archives while closing a Mark-of-the-Web flaw (CVE-2026-58052), and 26.02 patched an XZ decompression heap overflow (CVE-2026-14266). The 26.06 update adds better support for split files made with the Linux split utility and closes another batch of bugs.
@@ -25,7 +25,7 @@ The installer is about 2 MB and gives you two front ends: the 7-Zip File Manager
 ![7-Zip File Manager drive list showing total size, free space and filesystem type for each volume](screenshots/7zip-2026-1.png)
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_7zip-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -129,7 +129,7 @@ Trademarks. All product names, logos, and brands referenced in this repository a
 No warranty. This build is provided on an "as is" basis, without warranty of any kind, express or implied.
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_7zip-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
