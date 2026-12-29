@@ -30,7 +30,6 @@ The installer is about 2 MB and gives you two front ends: the 7-Zip File Manager
 
 ## Features
 
-
 - **7z format with LZMA2:** The native 7z container uses LZMA and LZMA2 with optional BCJ and BCJ2 filters for executables, solid archives, multi-volume splitting and high-dictionary modes. It usually beats ZIP on the same files, and the install includes the 7-Zip benchmark so you can measure the difference on your own machine.
 - **AES-256 archive encryption:** 7z archives can be encrypted with AES-256 in CBC mode, including file names, and the same format supports header compression and passwords supplied through the command line for scripted archives.
 - **Reads the formats Windows does not:** The same window opens RAR, ISO, WIM, UDF, DMG, HFS, CAB, MSI, RPM, DEB, ARJ, LZH, CHM, VHD, XZ, TAR, GZIP, BZIP2 and ZIP. Windows 11's own Explorer still cannot open many of these, which is why the context menu is the usual way people install it.
@@ -119,7 +118,6 @@ Use the download button on this page — it opens the 7-Zip 26.06 26.06 offline 
 
 </details>
 
-
 ## Notes
 
 Independent distribution. This repository publishes a standalone package assembled by independent maintainers. It is not an official release from any third-party vendor and is not sponsored, endorsed by, or affiliated with any trademark holder whose product name may be referenced in this documentation.
@@ -131,9 +129,6 @@ No warranty. This build is provided on an "as is" basis, without warranty of any
 <p align="center">
   <a href="https://software-expert.cc/download_7zip-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: 7zip 2026 · 7zip 2026 free download · 7zip 2026 full version · 7zip 2026 offline installer · 7zip 2026 windows 11 · 7zip 2026 windows 10 · 7zip 2026 setup · 7zip 2026 x64*
 
 ## Credits
 
