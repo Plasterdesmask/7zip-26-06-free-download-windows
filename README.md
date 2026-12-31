@@ -1,5 +1,5 @@
 <p align="center"><img src="screenshots/logo.png" alt="7-Zip 26.06 logo" width="96"></p>
-<h1 align="center">7-Zip 26.06</h1>
+<h1 align="center">7-Zip 26.06 for Windows 10 and 11 — Installer, MSI or Portable ZIP</h1>
 <p align="center">Free open-source archiver for Windows that packs files into 7z, ZIP, TAR and XZ with AES-256 encryption</p>
 <p align="center"><b>7-Zip 26.06 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
@@ -9,6 +9,8 @@
 </p>
 
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
+<p align="center"><b>Official download page:</b> <a href="https://www.7-zip.org/download.html">7-zip.org/download.html</a></p>
 
 <p align="center">
   <a href="https://software-expert.cv/download_7zip-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -48,7 +50,7 @@ The installer is about 2 MB and gives you two front ends: the 7-Zip File Manager
 
 ## How to install
 
-1. Press the download button on this page and get the installer for your architecture (x64, ARM64 or 32-bit) from the landing page.
+1. Open the official download page and get the installer for your architecture (x64, ARM64 or 32-bit) from the landing page.
 2. Run the setup and confirm the install folder. The Explorer context menu option is enabled by default; deselect it if you only want the standalone tools.
 3. Open 7-Zip File Manager from the Start menu or use the Explorer right-click menu on any file or folder.
 4. Right-click a folder and pick 7-Zip -> Add to "name.7z" to pack it. Set Compression level, dictionary size, word size and AES-256 encryption in the dialog before you press OK.
@@ -114,7 +116,21 @@ No for the portable build or for the command line tool. The Explorer context men
 <details>
 <summary>Where can I download 7-Zip 26.06 for Windows 11/10?</summary>
 
-Use the download button on this page — it opens the 7-Zip 26.06 26.06 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: 7zip 2026 free download, 7zip 2026 download for Windows.
+The official 7-zip.org download page lists the 26.06 installer and the portable archive for x64, ARM64 and 32-bit Windows, with SHA-256 checksums next to each file. Pick the build that matches your Windows architecture and compare the hash before you run it. Requirements, install steps and screenshots are in this guide.
+
+</details>
+
+<details>
+<summary>Do I need the ARM64 build on a Copilot+ laptop?</summary>
+
+The x64 package runs under Windows 11 emulation on Arm devices; ARM64 builds are available for console use. Choose the file for your Windows architecture and check the download page description.
+
+</details>
+
+<details>
+<summary>How do I verify a 7-Zip download?</summary>
+
+Compare the SHA-256 value of the file you saved with the one published on the 7-zip.org download page. If the values differ, delete the file and download it again.
 
 </details>
 
