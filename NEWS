@@ -3,3 +3,4 @@
 - fixed audio sync drift
 - fixed crash on window resize
 - updated codec mappings
+- 02 Jan 2027: small build and docs fixes
